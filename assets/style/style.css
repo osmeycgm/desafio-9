@@ -240,7 +240,42 @@
 .card-text small {
     color: hsl(0, 0%, 70%) !important;
 }
+#card2 {
+    margin-bottom: 30rem;
+}
+.pagination-container {
+    margin: 40px 0;
+}
 
+.pagination {
+    gap: 10px;
+}
+
+.page-item .page-link {
+    background-color: #000;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    padding: 10px 18px;
+}
+
+.page-item .page-link:hover {
+    background-color: #fff;
+    color: #000;
+    box-shadow: 0 4px 10px rgba(255, 255, 255, 0.3);
+}
+
+.page-item.active .page-link {
+    background-color: hsl(0, 82%, 39%);
+    color: #fff;
+
+}
+
+.page-item.disabled .page-link {
+    opacity: 0.5;
+    pointer-events: none;
+}
 .footer {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
@@ -416,10 +451,12 @@
     object-fit: cover;
 
 }
+
 .footer {
     display: flex;
     flex-direction: column;
 }
+
 @media (min-width: 576px) {
     .body {
         grid-template-areas:
@@ -443,43 +480,44 @@
     .card {
         margin: 15px;
     }
+
     .footer {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
-    grid-template-rows: repeat(1 1fr);
-    grid-area: footer;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-around;
-    background-color: hsl(0, 0%, 12%);
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        grid-template-rows: repeat(1 1fr);
+        grid-area: footer;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        background-color: hsl(0, 0%, 12%);
 
-}
+    }
 
-.redes {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    margin: 20px;
-}
+    .redes {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin: 20px;
+    }
 
-.footer .redes-head h3 {
-    color: #ffffff;
-}
+    .footer .redes-head h3 {
+        color: #ffffff;
+    }
 
-.redes-body a {
-    color: hsl(0, 82%, 39%);
-    text-decoration: none;
-    font-size: 25px;
-    margin: 0 10px;
-}
+    .redes-body a {
+        color: hsl(0, 82%, 39%);
+        text-decoration: none;
+        font-size: 25px;
+        margin: 0 10px;
+    }
 
-.copyright {
-    color: white;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 15px;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-}
+    .copyright {
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 15px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
 }
